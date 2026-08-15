@@ -18,7 +18,7 @@ export const dsprimis = {
   base       : "🇭🇹 Port-de-Paix, Haiti",
   focus      : ["WhatsApp automation", "Full stack web", "Bot infrastructure"],
   cofounder  : "Syrix Vision Company",
-  speaks     : ["French", "English", "Español", "Português"],
+  speaks     : ["French", "English", "Creole"],
   building   : "Squichy Bot — an automated WhatsApp bot",
   quote      : "Ship it, then make it better.",
 };
